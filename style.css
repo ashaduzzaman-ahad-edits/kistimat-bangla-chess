@@ -64,3 +64,11 @@ footer .social a:hover{background:var(--accent);color:#fff;transform:translateY(
 .feature .ficon{font-size:2rem;margin-bottom:8px}
 .feature h3{font-size:1.12rem;margin-bottom:4px}
 .feature p{color:var(--muted);font-size:.95rem}
+
+/* Weekly auto-release: upcoming episode placeholder */
+.upcoming{position:relative;width:100%;aspect-ratio:9/16;overflow:hidden;background:#000}
+.card .upcoming{border-radius:0}
+.watch-upcoming{border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.upcoming img{width:100%;height:100%;object-fit:cover;display:block;filter:blur(6px) brightness(.45);transform:scale(1.08)}
+.lock-badge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(7,20,14,.85);border:1px solid var(--accent2);color:var(--accent2);font-weight:700;padding:8px 18px;border-radius:999px;white-space:nowrap;font-size:.98rem;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.upcoming-note{text-align:center!important;color:var(--accent2)!important;font-weight:600}

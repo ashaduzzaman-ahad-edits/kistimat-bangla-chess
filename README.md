@@ -7,9 +7,10 @@ Live: https://ashaduzzaman-ahad-edits.github.io/kistimat-bangla-chess/
 ## কী আছে
 - `index.html` — হোমপেজ (hero, বট পরিচিতি, লঞ্চ ভিডিও, সর্বশেষ Reel, সিরিজ teaser)
 - `reels.html` — সব gameplay Reel
-- `series.html` — সিরিজ বিভাগ ("অনন্যা, তানহা আর আমি", "বট সিঁড়ি")
-- `watch/*.html` — প্রতিটা ভিডিওর নিজস্ব SEO পেজ (VideoObject schema সহ)
-- `videos/` — ভিডিও ফাইল, `posters/` — poster ছবি, `assets/` — logo
+- `series.html` — সিরিজ বিভাগ: "বট সিঁড়ি (Bot Ladder)" ৪ পর্ব + "অনন্যা, তানহা আর আমি" ৩০ পর্ব, সব পর্ব playable (2026-12-16 যোগ)
+- `watch/*.html` — প্রতিটা ভিডিওর নিজস্ব SEO পেজ (VideoObject schema সহ), মোট ৪২টা
+- `videos/` — Reel/launch ভিডিও, `videos/series/` — সিরিজ পর্ব, `videos/bot-ladder/` — বট সিঁড়ি পর্ব (সব 720×1280, crf 28 web copy)
+- `posters/` — Reel poster, `assets/posters/` — সিরিজ poster, `assets/` — logo
 - `sitemap.xml`, `robots.txt` — SEO
 
 ## নতুন ভিডিও যোগ করার নিয়ম

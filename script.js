@@ -10,8 +10,11 @@
     todayDhaka=new Date().toISOString().slice(0,10);
   }
   window.__kistimatTodayDhaka=todayDhaka;
+  var nowDhaka;
+  try{nowDhaka=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Dhaka',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date()).replace(', ','T');}catch(e){nowDhaka=todayDhaka+'T23:59';}
+  function released(date,time){return nowDhaka>=date+'T'+(time||'00:00');}
   document.querySelectorAll('.upcoming[data-release]').forEach(function(el){
-    if(todayDhaka>=el.dataset.release){
+    if(released(el.dataset.release,el.dataset.releaseTime)){
       var v=document.createElement('video');
       v.setAttribute('controlsList','nodownload');
       v.setAttribute('disablePictureInPicture','');
@@ -27,10 +30,10 @@
     }
   });
   document.querySelectorAll('[data-series-grid-start]').forEach(function(el){
-    if(todayDhaka>=el.dataset.seriesGridStart)el.hidden=false;
+    if(released(el.dataset.seriesGridStart,el.dataset.seriesGridStartTime))el.hidden=false;
   });
   document.querySelectorAll('[data-series-placeholder]').forEach(function(el){
-    if(todayDhaka>=el.dataset.seriesPlaceholder)el.remove();
+    if(released(el.dataset.seriesPlaceholder,el.dataset.seriesPlaceholderTime))el.remove();
   });
 })();
 

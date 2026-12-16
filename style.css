@@ -72,3 +72,5 @@ footer .social a:hover{background:var(--accent);color:#fff;transform:translateY(
 .upcoming img{width:100%;height:100%;object-fit:cover;display:block;filter:blur(6px) brightness(.45);transform:scale(1.08)}
 .lock-badge{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(7,20,14,.85);border:1px solid var(--accent2);color:var(--accent2);font-weight:700;padding:8px 18px;border-radius:999px;white-space:nowrap;font-size:.98rem;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 .upcoming-note{text-align:center!important;color:var(--accent2)!important;font-weight:600}
+
+.series-upcoming{text-align:center;padding:34px 16px;border:1px dashed var(--accent2);border-radius:22px;background:rgba(7,20,14,.5);margin:18px 0}

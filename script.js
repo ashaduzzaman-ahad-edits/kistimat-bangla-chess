@@ -26,6 +26,12 @@
       if(note)note.remove();
     }
   });
+  document.querySelectorAll('[data-series-grid-start]').forEach(function(el){
+    if(todayDhaka>=el.dataset.seriesGridStart)el.hidden=false;
+  });
+  document.querySelectorAll('[data-series-placeholder]').forEach(function(el){
+    if(todayDhaka>=el.dataset.seriesPlaceholder)el.remove();
+  });
 })();
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});

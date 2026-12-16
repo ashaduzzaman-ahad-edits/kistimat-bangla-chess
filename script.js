@@ -46,3 +46,11 @@ vids.forEach(v=>{
 });
 const vio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting&&!e.target.paused)e.target.pause()}),{threshold:.25});
 vids.forEach(v=>vio.observe(v));
+
+// Glass River mobile bottom nav
+(function(){
+  var base=location.pathname.indexOf('/watch/')>-1?'../':'';
+  var nav=document.createElement('div');nav.className='bottom-nav';
+  nav.innerHTML='<a href="'+base+'index.html">হোম</a><a href="'+base+'reels.html">Reel</a><a class="play" href="https://kistimat.pages.dev/" target="_blank" rel="noopener">♞<small>Play</small></a><a href="'+base+'series.html">সিরিজ</a><a href="https://www.instagram.com/dhaka.x.chess/" target="_blank" rel="noopener">Follow</a>';
+  document.body.appendChild(nav);
+})();

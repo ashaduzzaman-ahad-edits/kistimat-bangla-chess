@@ -116,3 +116,5 @@ footer .social a:hover{background:linear-gradient(135deg,var(--gold),var(--orang
 .card{position:relative}
 .card .body h3{font-size:1.02rem}
 @media(max-width:700px){.poster{flex-basis:124px}.poster .art{height:176px}.ghost-btn{margin:12px 0 0}}
+
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

@@ -29,6 +29,11 @@ nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(18px);-webkit-backdrop
 .cta{display:inline-block;margin-top:26px;background:linear-gradient(135deg,var(--gold),var(--orange));color:#241300;font-size:1.25rem;font-weight:800;padding:14px 38px;border-radius:999px;box-shadow:0 14px 38px rgba(255,197,49,.45);transition:.25s}
 .cta:hover{transform:translateY(-3px) scale(1.02)}
 .cta small{display:block;font-size:.85rem;font-weight:600;opacity:.85}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;margin-top:26px}
+.hero-actions .cta{margin-top:0}
+.apk-btn{display:inline-block;background:rgba(20,224,200,.12);border:1.5px solid var(--teal);color:var(--teal);font-size:1.15rem;font-weight:800;padding:14px 32px;border-radius:999px;box-shadow:0 14px 38px rgba(20,224,200,.25);backdrop-filter:blur(8px);transition:.25s}
+.apk-btn:hover{transform:translateY(-3px) scale(1.02);background:rgba(20,224,200,.22)}
+.apk-btn small{display:block;font-size:.85rem;font-weight:600;opacity:.85}
 section{padding:36px 0}
 h2.sec{font-size:clamp(1.6rem,4.8vw,2.3rem);margin-bottom:6px}
 p.sub{color:var(--muted);margin-bottom:22px}
